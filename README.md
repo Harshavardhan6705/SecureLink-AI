@@ -102,7 +102,7 @@ npm start
 
 ### `POST /api/scan`
 
-Analyzes a target URL with server-side SSRF validation.
+Analyzes a target URL with server-side SSRF validation
 
 **Request:**
 ```json
