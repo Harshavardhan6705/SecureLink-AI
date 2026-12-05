@@ -2,7 +2,7 @@
 
 > Modern URL Security & Phishing Heuristic Analysis Engine
 
-SecureLink Scanner is an original, client-safe URL security analysis and risk assessment tool. It inspects submitted web links, breaks down RFC 3986 components, evaluates them against multi-layered security heuristics, and outputs a transparent, explainable 0–100 risk score with detailed technical telemetry.
+SecureLink Scanner is an original, client-safe URL security analysis and risk assessment tool. It inspects submitted web links, breaks down RFC 3986 components, evaluates them against multi-layered security heuristics, and outputs a transparent, explainable 0–100 risk score with detailed technical telemetry.-----
 
 ---
 
